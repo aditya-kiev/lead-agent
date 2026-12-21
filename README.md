@@ -1,3 +1,5 @@
+> Superseded by github.com/aditya-kiev/leadpulse
+
 # Lead Qualification Agent
 
 An AI-powered lead qualification system built with LangGraph, FastAPI, and Google Gemini. It engages website leads via a webhook API, collects qualification data, scores leads against an ICP (real estate / insurance), handles objections, books meetings, and optionally sends SMS notifications.
